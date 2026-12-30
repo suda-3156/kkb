@@ -10,7 +10,7 @@
         "@base-ui/react": "^1.9.0",
         "@headless-tree/core": "^1.8.1",
         "@headless-tree/react": "^1.8.1",
-        "@hookform/resolvers": "^7.0.36",
+        "@hookform/resolvers": "^7.0.37",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
         "date-fns": "^4.4.0",
